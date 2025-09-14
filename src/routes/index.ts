@@ -1,9 +1,8 @@
 import { Router } from "express";
+import userRoutes from "./user.route.ts";
 
 const router = Router();
 
-router.get("/", (_req, res) => {
-  res.send("API Root");
-});
+router.use("/users", userRoutes);
 
 export default router;

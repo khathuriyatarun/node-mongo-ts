@@ -10,7 +10,6 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 
-// Register routes
 app.use("/api", router);
 
 
